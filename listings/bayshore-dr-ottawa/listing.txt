@@ -1,0 +1,83 @@
+# Lines that start with # are notes and are ignored.
+# Keep the names on the left as they are and write after the colon.
+# Leave a line empty if it does not apply.
+
+Title: 100 Bayshore Dr FH10, Crystal Bay - Rocky Point - Bayshore
+Listing number: X14245728
+
+# Type must be one of: office, shop, apartment, apartment-building, condominium, single-family, villa
+Type: shop
+# Label is shown instead of the type, for example Sale Of Business
+Label: Sale Of Business
+# For must be sale or rent
+For: sale
+# Price in dollars. For rent, the price per month
+Price: 99,000
+
+Address: 100 Bayshore Dr FH10
+City: Ottawa
+Postal code: K2B 8C1
+# Location line is the grey line under the title. If empty, the address is used
+Location line: Crystal Bay - Rocky Point - Bayshore, 7004 - Bayshore, Ottawa, Ontario K2B 8C1
+
+Bedrooms:
+Bathrooms:
+Garages:
+# Area in square feet
+Area:
+Year built:
+
+# Year-month-day
+Listed on: 2026-12-09
+# When it sells: write the sold date here, change Price to the sold price,
+# and put the old asking price in List price. Leave both empty until then
+Sold on:
+List price:
+# yes or no. "no" hides the listing without deleting it
+Show on site: yes
+Featured: no
+
+# Map: no, or the two numbers you get by right-clicking the place in Google Maps
+Map: no
+
+Small print: PropTx Innovations Inc. (PropTx) and Toronto Regional Real Estate Board (TRREB) assumes no responsibility for the accuracy of any information shown. Copyright TRREB 2026, used under license to PropTx 2026.
+
+[Client Remarks]
+Here is your chance to own a popular franchise in one of Ottawa's best and busiest shopping malls. Turn key business in food court of very popular Bayshore Shopping Centre. Prime location. Training available. Fully equipped with modern finishes, updated equipment, and a streamlined layout, the business offers a seamless takeover for an owner-operator or investor. Financials available for qualified buyers. Don't miss outstart your journey with one of the top-performing franchises today. Contact brokerage direct for more information. All inquiry through agent.
+
+[Overview]
+Type: Sale Of Business
+Use: Restaurant
+Category: Without Property
+Taxes: $0 (2025) Annual
+
+[Listing Information]
+PIN#: 047010127
+Taxes: $0 (2025) Annual
+Tax Year: 2025
+Legal Description: PART OF BLOCK I PLAN 465465, PARTS 7 TO 14, AND 20,ON 4R14855, SAVE & EXCEPT PARTS 12, 13, 15 & 18, 4R32199...
+Status: Available
+Possession Remarks: Flexible
+Seller Property Info Statement: Yes
+
+[Property Information]
+Lot Size: 0 x 0 Feet
+Lot Code: Unit
+Dir/Cross St: Bayshore Shopping Centre
+Directions: Bayshore Shopping Centre
+Garage Type: None
+A/C: Yes
+Zoning: GM
+HST Applicable To Sale Price: Included In
+Freestanding: No
+Franchise: Yes
+Washrooms: 0
+Apt/Unit: FH10
+Basement: N
+Elevator: Public
+Heating Type: Gas Forced Air Open
+Water: Municipal
+Sewers: San+Storm Avail
+Utilities: Available
+Area Influences: –
+Property Type: Sale Of Business

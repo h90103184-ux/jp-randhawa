@@ -1,0 +1,88 @@
+# Lines that start with # are notes and are ignored.
+# Keep the names on the left as they are and write after the colon.
+# Leave a line empty if it does not apply.
+
+Title:
+Listing number:
+
+# Type must be one of: office, shop, apartment, apartment-building, condominium, single-family, villa
+Type:
+# Label is shown instead of the type, for example Sale Of Business
+Label:
+# For must be sale or rent
+For: sale
+# Price in dollars. For rent, the price per month. Write contact to show "Contact for price"
+Price:
+
+Address:
+City:
+Postal code:
+# Location line is the grey line under the title. If empty, the address is used
+Location line:
+
+Bedrooms:
+Bathrooms:
+Garages:
+# Area in square feet
+Area:
+Year built:
+
+# Year-month-day
+Listed on:
+# When it sells: write the sold date here, change Price to the sold price,
+# and put the old asking price in List price. Leave both empty until then
+Sold on:
+List price:
+# yes or no. "no" hides the listing without deleting it
+Show on site: yes
+Featured: no
+
+# Map: no, or the two numbers you get by right-clicking the place in Google Maps
+Map: no
+
+# Notice is a short message in a box at the top of the page, for example Sold conditional
+Notice:
+Small print:
+
+[Client Remarks]
+# Paste the description below this line. It can be as long as you like.
+
+# Each [Heading] below becomes a table on the page. Add, remove or rename any of them.
+# Keep each "Name: value" on one line. Lines with nothing after the colon are not shown.
+# Delete [Overview] for a normal home; the page then shows bedrooms, bathrooms and area instead.
+
+[Overview]
+Type:
+Total area:
+Use:
+Category:
+Taxes:
+
+[Listing Information]
+Taxes:
+Tax Year:
+Legal Description:
+Status: Available
+Possession Remarks:
+
+[Property Information]
+Lot Size:
+Dir/Cross St:
+Directions:
+Garage Type:
+A/C:
+Zoning:
+Washrooms:
+Basement:
+Heating Type:
+Water:
+
+# For a table with columns, split each line with |, column names first, for example:
+# - Room | Level | Dimensions
+# - Living | Main | 5.35 m x 3.62 m
+
+# In a list, start each line with a dash, for example:
+# - Sprinklers
+[Features]
+
+[Security Features]

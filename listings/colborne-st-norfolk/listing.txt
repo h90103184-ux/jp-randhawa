@@ -1,0 +1,100 @@
+# Lines that start with # are notes and are ignored.
+# Keep the names on the left as they are and write after the colon.
+# Leave a line empty if it does not apply.
+
+Title: 33 Colborne St S, Norfolk
+Listing number: X13801044
+
+# Type must be one of: office, shop, apartment, apartment-building, condominium, single-family, villa
+Type: shop
+# Label is shown instead of the type, for example Sale Of Business
+Label: Sale Of Business
+# For must be sale or rent
+For: sale
+# Price in dollars. For rent, the price per month
+Price: 45,000
+
+Address: 33 Colborne St S
+City: Norfolk
+Postal code: N3Y 4H2
+# Location line is the grey line under the title. If empty, the address is used
+Location line: Norfolk, Simcoe, Norfolk, Ontario N3Y 4H2
+
+Bedrooms:
+Bathrooms:
+Garages:
+# Area in square feet
+Area:
+Year built:
+
+# Year-month-day
+Listed on: 2026-09-18
+# When it sells: write the sold date here, change Price to the sold price,
+# and put the old asking price in List price. Leave both empty until then
+Sold on: 2026-11-09
+List price: 119,000
+# yes or no. "no" hides the listing without deleting it
+Show on site: yes
+Featured: no
+
+# Map: no, or the two numbers you get by right-clicking the place in Google Maps
+Map: no
+
+Small print: PropTx Innovations Inc. (PropTx) and Toronto Regional Real Estate Board (TRREB) assumes no responsibility for the accuracy of any information shown. Copyright TRREB 2026, used under license to PropTx 2026.
+
+[Client Remarks]
+Finally! This Is The Opportunity For You To Be Your Own Boss And Become Part Of A Well-Established New Orleans Pizza Franchise. Join the pizza franchise revolution & seize the opportunity to grow your business. Situated on the prominent hard corner of Colborne Street South and Peel Street, this property offers excellent visibility and accessibility just two blocks from Highway 24 and steps away from Simcoe's Downtown core. The area is primarily commercial and benefits from proximity to the Norfolk Administrative Building, Norfolk County Public Library - Simcoe Branch, Talbot Gardens Arena, and Trinity Anglican Church. Additionally, the surrounding residential neighborhoods provide a strong and steady customer base, enhancing the property's appeal. The Pizza Store Is Approximately 1,000 Sqft And Has A Monthly Rent Of Approx. $2662.15 which Includes TMI And H.S.T. Please do not go directly or talk to Staff. Financials available through Listing Agents. Don't miss the opportunity. With a solid customer base and significant growth potential, this is a prime opportunity to elevate an already successful franchise.
+
+[Overview]
+Type: Sale Of Business
+Use: Pizzeria
+Category: Without Property
+Taxes: $0 (2025) Annual
+
+[Listing Information]
+Sold: $45,000 For Sale
+PIN#: 502250103
+Taxes: $0 (2025) Annual
+Tax Year: 2025
+Legal Description: PT LT 1-2 BLK 95 PL 182 PT 1 & 2 37R630; NORFOLK COUNTY
+Status: Sold
+Sold Date: 11/09/2026
+Possession Remarks: TBD
+Seller Property Info Statement: Yes
+
+[Property Information]
+Lot Size: 0 x 0 Feet
+Lot Code: Unit
+Dir/Cross St: Colborne St S and Peel St
+Directions: Colborne St S and Peel St
+Garage Type: None
+A/C: Yes
+Zoning: CG
+HST Applicable To Sale Price: Included In
+Freestanding: Yes
+Franchise: Yes
+Retail Area: 100 %
+Rail: No
+Chattels: Yes
+Days Open: 7
+Hours Open: 10:00 am to 8:00 pm
+Employees: 4
+Seats: 10
+Area: Norfolk
+Municipality: Norfolk
+Community: Simcoe
+Washrooms: 0
+Basement: N
+Elevator: None
+Heating Type: Gas Forced Air Closd
+Water: Municipal
+Sewers: San Avail
+Utilities: Available
+Area Influences: –
+Property Type: Sale Of Business
+
+[Features]
+- Sprinklers
+
+[Security Features]
+- Yes
