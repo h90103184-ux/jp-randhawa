@@ -1,0 +1,103 @@
+# Lines that start with # are notes and are ignored.
+# Keep the names on the left as they are and write after the colon.
+# Leave a line empty if it does not apply.
+
+Title: 900 Watters Rd 7, Orleans - Cumberland and Area
+Listing number: X14194366
+
+# Type must be one of: office, shop, apartment, apartment-building, condominium, single-family, villa
+Type: shop
+# Label is shown instead of the type, for example Sale Of Business
+Label: Sale Of Business
+# For must be sale or rent
+For: sale
+# Price in dollars. For rent, the price per month
+Price: 249,000
+
+Address: 900 Watters Rd 7
+City: Ottawa
+Postal code: K4A 0B4
+# Location line is the grey line under the title. If empty, the address is used
+Location line: Orleans - Cumberland and Area, 1105 - Fallingbrook/Pineridge, Ottawa, Ontario K4A 0B4
+
+Bedrooms:
+Bathrooms:
+Garages:
+# Area in square feet
+Area: 1505
+Year built:
+
+# Year-month-day
+Listed on: 2026-11-19
+# When it sells: write the sold date here, change Price to the sold price,
+# and put the old asking price in List price. Leave both empty until then
+Sold on:
+List price:
+# yes or no. "no" hides the listing without deleting it
+Show on site: yes
+Featured: no
+
+# Map: no, or the two numbers you get by right-clicking the place in Google Maps
+Map: no
+
+Small print: PropTx Innovations Inc. (PropTx) and Toronto Regional Real Estate Board (TRREB) assumes no responsibility for the accuracy of any information shown. Copyright TRREB 2026, used under license to PropTx 2026.
+
+[Client Remarks]
+Excellent Turnkey Franchised Business Opportunity - BAR BURRITO located in a high-traffic plaza in the heart of Orleans, Ottawa. Built-in 2024, the store features nearly new appliances and furniture, offering a turnkey business opportunity with no setup hassle. With ample parking, a seating capacity for 28 dine-in customers, and proximity to offices, businesses, and shopping malls, this location guarantees a steady flow of customers. Long Lease option to renew, Royalty+ Advertising: 8%. Employees 3 FT & 2 PT. Sales in 2026 from 1st January to 31st October $425,000 to $450,000. With proven profitability, a loyal customer base, and full franchise support, this business is ready for its new owner to step in and succeed. Don't miss this opportunity!
+
+[Overview]
+Type: Sale Of Business
+Total area: 1505 Sq Ft
+Use: Restaurant
+Category: Without Property
+Taxes: $0 (2025) Annual
+
+[Listing Information]
+PIN#: 145314198
+Taxes: $0 (2025) Annual
+Tax Year: 2025
+Legal Description: FIRSTLY: PART BLOCK 78, PLAN 4M1336, PARTS 1 TO 8,11 4R31114; SUBJECT TO AN EASEMENT IN GROSS OVER PARTS 1,5,11 4R31114 AS IN OC2012442; SUBJECT TO AN EASEMENT IN GROSS OVER PARTS 7,8 4R31114 AS IN OC2012459; SUBJECT TO AN EASEMENT IN GROSS OVER PARTS 4 TO 7,11 4R31114 AS IN OC2012460; SECONDLY: PART BLOCK 89, PLAN 4M844, PART 2 4R14167; SUBJECT TO AN EASEMENT AS IN LT815818; SUBJECT TO AN EASEMENT AS IN LT816820; THIRDLY: PART BLOCK 89, PLAN 4M844, PARTS 3,4,5 4R14167; SUBJECT TO AN EASEMENT AS
+Status: Available
+Possession Remarks: Flexible
+Seller Property Info Statement: No
+
+[Property Information]
+Lot Size: 0 x 0 Feet
+Lot Size Source: MPAC
+Lot Code: Unit
+Dir/Cross St: Watters Road
+Directions: To reach 900 Watters Road in Orleans from your location, take the Trans-Canada Hwy/ON-417 E and follow it to Ottawa Regional Rd 174, continuing until you reach the Watters Road exit.
+Garage Type: Outside/Surface
+A/C: Yes
+Zoning: GM[1362]H(18.5)
+HST Applicable To Sale Price: Included In
+Freestanding: No
+Franchise: Yes
+Retail Area: 100 %
+Rail: No
+Chattels: Yes
+Days Open: 7
+Hours Open: Sunday to Thursday: 11AM to 10PM; Friday & Saturday: 11AM to 4AM
+Employees: 5
+Seats: 28
+Area: Ottawa
+Municipality: Orleans - Cumberland and Area
+Community: 1105 - Fallingbrook/Pineridge
+Washrooms: 0
+Apt/Unit: 7
+Basement: N
+Heating Type: Gas Forced Air Closd
+Water: Municipal
+Sewers: San+Storm
+Utilities: Yes
+Area Influences: –
+Property Type: Sale Of Business
+
+[Features]
+- Sprinklers
+
+[Security Features]
+- Yes
+
+[Waterfront]
+WaterfrontYN: No
