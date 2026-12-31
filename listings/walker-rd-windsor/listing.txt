@@ -1,0 +1,94 @@
+# Lines that start with # are notes and are ignored.
+# Keep the names on the left as they are and write after the colon.
+# Leave a line empty if it does not apply.
+
+Title: 4140 Walker Rd 3, Windsor
+Listing number: X14268710
+
+# Type must be one of: office, shop, apartment, apartment-building, condominium, single-family, villa
+Type: shop
+# Label is shown instead of the type, for example Sale Of Business
+Label: Sale Of Business
+# For must be sale or rent
+For: sale
+# Price in dollars. For rent, the price per month
+Price: 489,000
+
+Address: 4140 Walker Rd 3
+City: Windsor
+Postal code: N8W 3T5
+# Location line is the grey line under the title. If empty, the address is used
+Location line: Windsor, Essex, Ontario N8W 3T5
+
+Bedrooms:
+Bathrooms:
+Garages:
+# Area in square feet
+Area: 2200
+Year built:
+
+# Year-month-day
+Listed on: 2026-12-21
+# yes or no. "no" hides the listing without deleting it
+Show on site: yes
+Featured: yes
+
+# Map: no, or the two numbers you get by right-clicking the place in Google Maps
+Map: no
+# Which part of the first photo to keep when it is cropped: left-right, then up-down
+Cover photo position: 90% 50%
+Small print: PropTx Innovations Inc. (PropTx) and Toronto Regional Real Estate Board (TRREB) assumes no responsibility for the accuracy of any information shown. Copyright TRREB 2026, used under license to PropTx 2026.
+
+[Client Remarks]
+Exceptional opportunity to own a well-established Mary Brown's Chicken franchise in one of Windsor's busiest commercial corridors. Located in the highly desirable Walker Place retail plaza, this approximately 2,200 sq. ft. turnkey restaurant features seating for 25 guests, a drive-thru, and an outdoor patio, offering multiple revenue opportunities through dine-in, takeout, drive-thru, delivery, and seasonal patio service. The business benefits from excellent visibility on Walker Road, ample customer parking, strong daily traffic, and convenient access to Highway 401 and Windsor International Airport. An excellent opportunity for an owner-operator, investor, or qualified buyer. Approx. Sale in 2025 $625,000.00 and In 2026Approx. $550,000.00, Lease: 5 + 5 Years Extension Option Royalty Fee: 9% .Store Area: Approx.2200 Sq. Ft. Don't Miss This Opportunity franchisee.
+
+[Overview]
+Type: Sale Of Business
+Total area: 2200 Sq Ft
+Use: Restaurant
+Category: Without Property
+Taxes: $0 (2025) Annual
+
+[Listing Information]
+PIN#: 015602623
+Taxes: $0 (2025) Annual
+Tax Year: 2025
+Legal Description: PT LT 15 CON 6 SANDWICH DESIGNATED AS PTS 5, 8 PL 12R24533 SUBJECT TO AN EASEMENT AS IN LT368847 SUBJECT TO AN EASEMENT AS IN LT368849 TOGETHER WITH AN EASEMENT AS IN LT368849 TOGETHER WITH AN EASEMENT OVER PT 7 PL 12R24533 AS IN CE474960 SUBJECT TO AN EASEMENT IN GROSS AS IN CE599779 CITY OF WINDSOR
+Status: Available
+Possession Remarks: Flexible
+Assessment: / 2025
+Seller Property Info Statement: No
+
+[Property Information]
+Lot Size: 0 x 0 Feet
+Lot Size Source: MPAC
+Lot Code: Unit
+Dir/Cross St: Walker Road & Division Road (County Road 7)
+Directions: Located on the west side of Walker Road, south of Division Road (County Rd 7), in the Walker Place retail plaza with direct access to Highway 401.
+Garage Type: Plaza
+A/C: Yes
+Zoning: CD 3.3
+HST Applicable To Sale Price: Included In
+Freestanding: No
+Franchise: Yes
+Retail Area: 100 %
+Chattels: Yes
+Days Open: 7
+Hours Open: Monday 11 a.m to 12 p.m ; Tuesday to Thursday 11a.m to 10 p.m ; Friday & Saturady 11 a.m to 12 a.m Sunday 11a.m to 10 p.m
+Employees: 5
+Seats: 25
+Area: Essex
+Municipality: Windsor
+Washrooms: 0
+Apt/Unit: 3
+Basement: N
+Heating Type: Gas Forced Air Closd
+Water: Municipal
+Area Influences: –
+Property Type: Sale Of Business
+
+[Features]
+- Sprinklers
+
+[Security Features]
+- Yes
