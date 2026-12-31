@@ -1,0 +1,99 @@
+# Lines that start with # are notes and are ignored.
+# Keep the names on the left as they are and write after the colon.
+# Leave a line empty if it does not apply.
+
+Title: 221 Glendale Ave FC10, St. Catharines
+Listing number: X13713042
+
+# Type must be one of: office, shop, apartment, apartment-building, condominium, single-family, villa
+Type: shop
+# Label is shown instead of the type, for example Sale Of Business
+Label: Sale Of Business
+# For must be sale or rent
+For: sale
+# Price in dollars. For rent, the price per month
+Price: 239,000
+
+Address: 221 Glendale Ave FC10
+City: St. Catharines
+Postal code: L2T 2K9
+# Location line is the grey line under the title. If empty, the address is used
+Location line: St. Catharines, 461 - Glendale/Glenridge, Niagara, Ontario L2T 2K9
+
+Bedrooms:
+Bathrooms:
+Garages:
+# Area in square feet
+Area: 392
+Year built:
+
+# Year-month-day
+Listed on: 2026-08-26
+# When it sells: write the sold date here, change Price to the sold price,
+# and put the old asking price in List price. Leave both empty until then
+Sold on:
+List price:
+# yes or no. "no" hides the listing without deleting it
+Show on site: yes
+Featured: no
+
+# Map: no, or the two numbers you get by right-clicking the place in Google Maps
+Map: no
+
+Small print: PropTx Innovations Inc. (PropTx) and Toronto Regional Real Estate Board (TRREB) assumes no responsibility for the accuracy of any information shown. Copyright TRREB 2026, used under license to PropTx 2026.
+
+[Client Remarks]
+This charming establishment has not only won the hearts of the local community but has also become a favorite destination for bubble tea enthusiasts . Established, successful, profitable, easy turnkey business is ready for the next bubble tea enthusiast/owner. Training will be provided. Freshly squeezed is part of the growing demand for juice bars with over 60 locations in Canada. Don't miss this opportunity to own this business and join this franchise and be part of a proven brand. Great exposure and location in the mall. Easy to operate. Take over and continue this profitable business without a hitch Freshly Squeezed Juice Franchise for sale in the highly sought-after Pen Centre Mall, St. Catharine's. This well-established and recognized franchise is situated in one of Niagara's busiest shopping malls, providing excellent visibility and consistent foot traffic throughout the day. This is a turnkey business in a prime mall location with strong growth potential through extended hours, mall promotions, and delivery platforms. Annual Sales 2025: Approx. $370,000 TO $400,000: Approx. Lease: Current Lease Long Term Till 2032 +5 Years Royalty Fee: 6%Advertising Fee: 2%Store Area: Approx. 392 Sq. Ft. Full Training Will Be Provided To The New Buyer. Don't Miss This Opportunity!
+
+[Overview]
+Type: Sale Of Business
+Total area: 392 Sq Ft
+Use: Food Court Outlet
+Category: Without Property
+Taxes: $0 (2025) Annual
+
+[Listing Information]
+PIN#: 463420068
+Taxes: $0 (2025) Annual
+Tax Year: 2025
+Legal Description: PART LOTS 13 & 14 CONCESSION 9 GRANTHAM, BEING PART 1-31 PLAN 30R7842; T/W RO695080; S/T MR9146, RO410298, RO689379, RO697278, RO707608, RO724858, RO736590 CITY OF ST. CATHARINE
+Status: Available
+Possession Remarks: TBD
+Seller Property Info Statement: No
+
+[Property Information]
+Lot Size: 0 x 0 Feet
+Lot Code: Unit
+Dir/Cross St: Glendale Avenue / Hwy 406
+Directions: Glendale Avenue
+Garage Type: None
+A/C: Yes
+Zoning: C4
+HST Applicable To Sale Price: Included In
+Freestanding: No
+Franchise: Yes
+Retail Area: 100 %
+Rail: No
+Chattels: Yes
+Days Open: 7
+Hours Open: Mall hours
+Employees: 4
+Seats: 0
+Area: Niagara
+Municipality: St. Catharines
+Community: 461 - Glendale/Glenridge
+Washrooms: 0
+Apt/Unit: FC10
+Basement: N
+Heating Type: Elec Forced Air
+Water: Municipal
+Sewers: San+Storm
+Utilities: Available
+Area Influences: –
+Property Type: Sale Of Business
+
+[Features]
+- Sprinklers
+
+[Security Features]
+- Yes
