@@ -1,0 +1,95 @@
+# Lines that start with # are notes and are ignored.
+# Keep the names on the left as they are and write after the colon.
+# Leave a line empty if it does not apply.
+
+Title: 13430 Tecumseh Rd, Tecumseh
+Listing number: X14269466
+
+# Type must be one of: office, shop, apartment, apartment-building, condominium, single-family, villa
+Type: shop
+# Label is shown instead of the type, for example Sale Of Business
+Label: Sale Of Business
+# For must be sale or rent
+For: sale
+# Price in dollars. For rent, the price per month
+Price: 289,000
+
+Address: 13430 Tecumseh Rd
+City: Tecumseh
+Postal code: N8N 3N7
+# Location line is the grey line under the title. If empty, the address is used
+Location line: Tecumseh, Tecumseh, Essex, Ontario N8N 3N7
+
+Bedrooms:
+Bathrooms:
+Garages:
+# Area in square feet
+Area: 2500
+Year built:
+
+# Year-month-day
+Listed on: 2026-12-21
+# When it sells: write the sold date here, change Price to the sold price,
+# and put the old asking price in List price. Leave both empty until then
+Sold on:
+List price:
+# yes or no. "no" hides the listing without deleting it
+Show on site: yes
+Featured: no
+
+# Map: no, or the two numbers you get by right-clicking the place in Google Maps
+Map: no
+
+Small print: PropTx Innovations Inc. (PropTx) and Toronto Regional Real Estate Board (TRREB) assumes no responsibility for the accuracy of any information shown. Copyright TRREB 2026, used under license to PropTx 2026.
+
+[Client Remarks]
+Exceptional opportunity to own a well-established Mary Brown's Chicken franchise in one of Tecumesh's premier retail destination. Located in the highly desirable Green valley plaza. This approximately 2,500 sq. ft. turnkey restaurant features seating for 25 guests, a drive-thru, and an outdoor patio, offering multiple revenue opportunities through dine-in, takeout, drive-thru, delivery, and seasonal patio service. The business benefits from excellent visibility on Walker Road, ample customer parking, strong daily traffic, and convenient access to Highway 401 and Windsor International Airport. An excellent opportunity for an owner-operator, investor, or qualified buyer. Approx. Sale in 2025 $485,000.00 and In 2026Approx. $350,000.00, Lease: 5 + 5 Years Extension Option Royalty Fee: 9% . Don't Miss This Opportunity franchisee.
+
+[Overview]
+Type: Sale Of Business
+Total area: 2500 Sq Ft
+Use: Restaurant
+Category: Without Property
+Taxes: $0 (2025) Annual
+
+[Listing Information]
+PIN#: 752710015
+Taxes: $0 (2025) Annual
+Tax Year: 2025
+Legal Description: PT LT 1 CON WEST OF RIVER PECHE MAIDSTONE (ST CLAIR BEACH) PT 1 12R14186 EXCEPT PT 1 12R14654; S/T R1325331; S/T R1117141, R1360744, R1360746, R1360747, R1384928, R912513; TECUMSEH
+Status: Available
+Possession Remarks: Flexible
+Seller Property Info Statement: No
+
+[Property Information]
+Lot Size: 0 x 0 Feet
+Lot Code: Unit
+Dir/Cross St: Tecumseh Rd E & Manning Rd
+Directions: Located on the north side of Tecumseh Rd E, east of Manning Rd, in Green Valley Plaza. Minutesfrom E.C. Row Expressway and Highway 401.
+Garage Type: Plaza
+A/C: Yes
+Zoning: C
+HST Applicable To Sale Price: In Addition To
+Freestanding: No
+Franchise: No
+Retail Area: 100 %
+Chattels: Yes
+Days Open: 7
+Hours Open: Monday to Sunday 11AM to 10PM
+Employees: 4
+Seats: 25
+Area: Essex
+Municipality: Tecumseh
+Community: Tecumseh
+Washrooms: 0
+Basement: N
+Heating Type: Gas Forced Air Closd
+Water: Municipal
+Area Influences: –
+Property Type: Sale Of Business
+
+[Features]
+- Sprinklers
+
+[Security Features]
+- Yes
