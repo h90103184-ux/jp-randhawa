@@ -1,0 +1,145 @@
+# Lines that start with # are notes and are ignored.
+# Keep the names on the left as they are and write after the colon.
+# Leave a line empty if it does not apply.
+
+Title: 13946 Mclaughlin Rd, Caledon
+Listing number: W14131588
+
+# Type must be one of: office, shop, apartment, apartment-building, condominium, single-family, villa
+Type: single-family
+# Label is shown instead of the type, for example Sale Of Business
+Label: Detached Bungalow
+# For must be sale or rent
+For: sale
+# Price in dollars. For rent, the price per month
+Price: 1,069,000
+
+Address: 13946 Mclaughlin Rd
+City: Caledon
+Postal code: L7C 2A3
+# Location line is the grey line under the title. If empty, the address is used
+Location line: Caledon, Rural Caledon, Peel, Ontario L7C 2A3
+
+Bedrooms: 6
+Bathrooms: 2
+Garages: 2
+# Area in square feet
+Area:
+Year built:
+
+# Year-month-day
+Listed on: 2026-10-30
+# When it sells: write the sold date here, change Price to the sold price,
+# and put the old asking price in List price. Leave both empty until then
+Sold on:
+List price:
+# yes or no. "no" hides the listing without deleting it
+Show on site: yes
+Featured: no
+
+# Map: no, or the two numbers you get by right-clicking the place in Google Maps
+Map: no
+
+Small print: PropTx Innovations Inc. (PropTx) and Toronto Regional Real Estate Board (TRREB) assumes no responsibility for the accuracy of any information shown. Copyright TRREB 2026, used under license to PropTx 2026.
+
+[Client Remarks]
+Stunning Bungalow on half Acre in Prime Caledon Location! Private Lot On Paved Road, 10 Mins To Brampton, Georgetown And Cheltenham! All The Work's Been Done Here With Hardwood Floors, Renovated Kitchen & Bath, Bay Windows on main floor, Roof, Furnace & A/C, Baseboards & Trim!. Finished Basement W/Sep. Ent. And 2nd Kitchen, 2nd Laundry, Rec Room, Games Room, Beautiful 3 Pc Bath, Big Cantina! 16'X15' Workshop And A Garden Shed! Bonus Storage Room At Back Of Garage.
+
+[Overview]
+Type: Detached Bungalow
+Bedrooms: 3+3
+Bathrooms: 2
+Rooms: 7+3
+Total parking spaces: 10
+Square feet: 1100-1500
+Taxes: $5,659.17 (2025)
+
+[Listing Information]
+PIN#: 142570034
+Taxes: $5,659.17
+Tax Year: 2025
+Land Lease/$/Freq: No
+Legal Description: PT LT 27 CON 2 WHS CHINGUACOUSY AS IN RO1132426 ; CALEDON
+Status: Available
+Possession Remarks: TBD
+Seller Property Info Statement: No
+
+[Property Information]
+Fronting On: West
+Lot Size: 100 x 217.8 Feet
+Square Feet: 1100-1500
+Dir/Cross St: Mclaughlin RD & King RD
+Directions: King/Mclaughlin
+Garage: Yes
+Garage Type: Attached
+Garage Parking Spaces: 2
+Drive: Available, Private
+Parking Drive Spaces: 8
+Total Parking Spaces: 10
+Pool: None
+A/C: Central Air
+HST Applicable To Sale Price: Included In
+Area: Peel
+Municipality: Caledon
+Community: Rural Caledon
+Rooms: 7+3
+Bedrooms: 3+3
+Washrooms: 2
+Kitchens: 1+1
+Exterior: Brick, Shingle
+Roof: Shingles
+Foundation: Concrete
+Survey Type: Unknown
+Basement: Apartment / Sep Entrance
+Heating Source: Electric
+Heating Type: Forced Air
+Water: Well
+Sewers: Septic
+Area Influences: –
+Property Type: Detached
+Link: N
+Style: Bungalow
+Family Room: N
+Fireplace/Stv: Y
+Central Vac: No
+
+[Features]
+- Fireplace/Stove
+
+[Interior Features]
+- Other
+
+[Special Designations]
+- Unknown
+
+[Waterfront]
+WaterfrontYN: No
+
+[Room Info]
+- Room | Level | Dimensions | Notes
+- Living | Main | 5.35 m x 3.62 m (17.55 ft x 11.88 ft) | Hardwood Floor, Wood Stove, Bay Window
+- Dining | Main | 3.5 m x 3.1 m (11.48 ft x 10.17 ft) | Hardwood Floor, Separate Rm
+- Kitchen | Main | 5.18 m x 2.72 m (16.99 ft x 8.92 ft) | French Doors, W/O To Deck
+- Prim Bdrm | Main | 3.35 m x 4.1 m (10.99 ft x 13.45 ft) | Hardwood Floor, Closet
+- 2nd Br | Main | 2.87 m x 3.8 m (9.42 ft x 12.47 ft) | Hardwood Floor, Closet
+- 3rd Br | Main | 2.75 m x 2.75 m (9.02 ft x 9.02 ft) | Heated Floor, Closet
+- 4th Br | Bsmt | 3.78 m x 3.32 m (12.4 ft x 10.89 ft) | Laminate, W/I Closet
+- 5th Br | Bsmt | 2.7 m x 2.5 m (8.86 ft x 8.2 ft) | Laminate
+- | Bsmt | 5.28 m x 3.88 m (17.32 ft x 12.73 ft) | Laminate
+- Kitchen | Bsmt | 5.28 m x 3.88 m (17.32 ft x 12.73 ft) | Tile Floor
+- Living | Bsmt | 6.32 m x 3.9 m (20.73 ft x 12.8 ft) | Laminate, Pot Lights
+
+[Washroom Info]
+- # of Washrooms | Pieces | Level
+- 1 | 5 | Main
+- 1 | 3 | Bsmt
+
+[Inclusions]
+- All Elf's
+- 2 Fridges
+- 2 Stoves
+- B/I Dishwasher
+- Micro/Exhaust In Basement
+- Blinds T/O
+- 2 Washers
+- 2 Dryers
