@@ -1,0 +1,636 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/figtree';
+@import 'swiper/css';
+@import 'swiper/css/a11y';
+@import 'leaflet/dist/leaflet.css';
+
+/* Brand: colours and fonts. Change them here and the whole site follows. */
+@theme {
+    --color-red: #da1218;
+    --color-red-deep: #a90c11;
+    --color-ice: #f0f5f8;
+    --color-line: #d3dde4;
+    --color-slate: #505c66;
+    --color-maroon: #4a0104;
+    --color-gold: #f0c66a;
+    --font-sans: 'Figtree Variable', system-ui, sans-serif;
+    --ease-cut: cubic-bezier(0.22, 0.8, 0.24, 1);
+}
+
+@view-transition {
+    navigation: auto;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 6.5rem;
+    }
+    body {
+        @apply bg-white font-sans text-[1.0625rem] leading-relaxed text-black antialiased;
+    }
+    h1,
+    h2,
+    h3 {
+        @apply text-balance;
+    }
+    h1,
+    h2 {
+        @apply leading-[1.08] font-extrabold tracking-[-0.03em];
+    }
+    button,
+    select,
+    summary,
+    [type='checkbox'] {
+        cursor: pointer;
+    }
+    :focus-visible {
+        outline: 3px solid var(--color-red);
+        outline-offset: 3px;
+    }
+    .on-dark :focus-visible,
+    .on-dark:focus-visible {
+        outline-color: #fff;
+    }
+}
+
+@layer components {
+    .wrap {
+        @apply mx-auto w-full max-w-[85rem] px-5 sm:px-8;
+    }
+    .h-page {
+        @apply text-4xl sm:text-5xl;
+    }
+    .h-section {
+        @apply text-3xl sm:text-[2.75rem];
+    }
+    .btn {
+        @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-3 text-base leading-tight font-semibold transition duration-200 active:scale-[0.98];
+    }
+    .btn-red {
+        @apply text-white;
+        background: linear-gradient(100deg, #b50d13, #e3171d 60%, #f0473a) 0 / 160% 100%;
+        transition: background-position 0.4s, scale 0.2s, box-shadow 0.3s;
+    }
+    .btn-red:hover {
+        background-position: 100% 0;
+        box-shadow: 0 10px 28px -8px rgb(218 18 24 / 0.6);
+    }
+    .btn-white {
+        @apply bg-white text-black hover:bg-gold;
+    }
+    .btn-glass {
+        @apply border border-white/50 bg-white/10 text-white backdrop-blur-sm hover:bg-white hover:text-black;
+    }
+    .btn-line {
+        @apply border border-black hover:bg-black hover:text-white;
+    }
+    .link {
+        @apply font-semibold underline decoration-red decoration-2 underline-offset-4 hover:text-red;
+    }
+    .field-label {
+        @apply mb-1.5 block text-sm font-semibold;
+    }
+    .field {
+        @apply block min-h-12 w-full min-w-0 rounded-xl border border-slate/50 bg-white px-3.5 py-2.5 text-base text-black placeholder:text-slate;
+    }
+    .field:focus {
+        border-color: #000;
+        outline: 2px solid #000;
+        outline-offset: -1px;
+    }
+    .field[aria-invalid='true'] {
+        @apply border-red;
+    }
+    select.field {
+        appearance: none;
+        padding-right: 2.25rem;
+        text-overflow: ellipsis;
+        background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='m1 1 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 0.9rem center;
+    }
+    .error {
+        @apply mt-1.5 text-sm font-medium text-red;
+    }
+}
+
+/* ---- Header ---- */
+.nav-link {
+    position: relative;
+    padding-block: 0.5rem;
+    font-weight: 600;
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    inset: auto 0 0;
+    height: 3px;
+    background: var(--color-red);
+    transform: scaleX(0);
+    transition: transform 0.3s var(--ease-cut);
+}
+.nav-link:hover::after,
+.nav-link[aria-current='page']::after {
+    transform: none;
+}
+
+/* ---- Gradients taken from the banner: maroon to red, and pale ice to white ---- */
+.grad-red {
+    background: linear-gradient(115deg, #4a0104 0%, #8e0a10 34%, #cf1319 64%, #ee4a3b 100%) 0 0 / 200% 200%;
+    animation: drift 16s ease-in-out infinite alternate;
+}
+.grad-dark {
+    background:
+        radial-gradient(60rem 34rem at 88% 8%, rgb(207 19 25 / 0.55), transparent 65%),
+        radial-gradient(44rem 30rem at 4% 100%, rgb(142 10 16 / 0.6), transparent 65%), #170203;
+}
+.grad-light {
+    background:
+        radial-gradient(48rem 30rem at 100% 0%, rgb(238 74 59 / 0.17), transparent 70%),
+        radial-gradient(46rem 32rem at 0% 45%, rgb(150 196 222 / 0.4), transparent 70%),
+        linear-gradient(180deg, #fff, var(--color-ice) 45%, #fff);
+}
+@keyframes drift {
+    to {
+        background-position: 100% 100%;
+    }
+}
+
+/* ---- Main banner ---- */
+@keyframes banner-in {
+    from {
+        clip-path: inset(0 100% 0 0);
+        scale: 1.06;
+    }
+    to {
+        clip-path: inset(0);
+        scale: 1;
+    }
+}
+.rise {
+    animation: rise 0.9s var(--ease-cut) var(--d, 0s) both;
+}
+@keyframes rise {
+    from {
+        opacity: 0;
+        transform: translateY(2rem);
+    }
+}
+/* ---- Property type tiles ---- */
+.tile img {
+    transition: transform 0.9s var(--ease-cut);
+}
+.tile:hover img,
+.tile:focus-visible img {
+    transform: scale(1.08);
+}
+.tile::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(0deg, rgb(74 1 4 / 0.92), rgb(74 1 4 / 0.05) 55%, transparent),
+        linear-gradient(120deg, rgb(218 18 24 / 0.22), transparent 55%);
+    opacity: 0.92;
+    transition: opacity 0.5s;
+}
+.tile:hover::after {
+    opacity: 0.72;
+}
+
+/* ---- "The cut": things open from a centre line, the way the JP logo is split ---- */
+.js [data-cut] {
+    clip-path: inset(50% 0);
+}
+.js [data-cut].is-in {
+    clip-path: inset(0);
+    transition: clip-path 0.9s var(--ease-cut) var(--d, 0s);
+}
+.js [data-cut] img {
+    scale: 1.12;
+}
+.js [data-cut].is-in img {
+    scale: 1;
+    transition: scale 1.3s var(--ease-cut) var(--d, 0s);
+}
+.logo-split {
+    position: relative;
+    aspect-ratio: 400 / 325;
+}
+.logo-split img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    transition:
+        translate 0.9s var(--ease-cut) 0.35s,
+        clip-path 0.7s var(--ease-cut) 0.7s;
+}
+.logo-split img:nth-child(1) {
+    clip-path: inset(0 0 58.4% 0);
+}
+.logo-split img:nth-child(2) {
+    clip-path: inset(41.6% 0 46.6% 0);
+}
+.logo-split img:nth-child(3) {
+    clip-path: inset(53.6% 0 0 0);
+}
+.js .logo-split:not(.is-in) img:nth-child(1) {
+    translate: 0 6.4%;
+}
+.js .logo-split:not(.is-in) img:nth-child(2) {
+    clip-path: inset(41.6% 50% 46.6% 50%);
+}
+.js .logo-split:not(.is-in) img:nth-child(3) {
+    translate: 0 -6.4%;
+}
+
+/* ---- Listing cards, grid and list ---- */
+.card {
+    transition:
+        transform 0.45s var(--ease-cut),
+        box-shadow 0.45s;
+}
+.card-photo img {
+    transition:
+        transform 0.9s var(--ease-cut),
+        opacity 0.55s;
+}
+/* Pointing at a card shows its second photo, usually the inside */
+@media (hover: hover) {
+    .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 30px 50px -26px rgb(74 1 4 / 0.45);
+    }
+    .card:hover .card-photo img {
+        transform: scale(1.05);
+    }
+    .card:hover .photo-second {
+        opacity: 1;
+    }
+}
+.listings {
+    display: grid;
+    gap: 2.75rem 1.75rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+}
+@media (min-width: 40rem) {
+    .listings.is-list {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+    }
+    .listings.is-list .card {
+        display: grid;
+        grid-template-columns: minmax(0, 20rem) minmax(0, 1fr);
+        align-items: center;
+    }
+}
+.listings:not(.is-list) .card-text {
+    display: none;
+}
+
+/* ---- Listing page: arrows on the photo itself ---- */
+.photo-arrow {
+    position: absolute;
+    top: 50%;
+    z-index: 10;
+    display: grid;
+    width: 3rem;
+    height: 3rem;
+    margin-top: -1.5rem;
+    place-items: center;
+    border-radius: 50%;
+    background: rgb(255 255 255 / 0.94);
+    color: #000;
+    box-shadow: 0 6px 20px -4px rgb(0 0 0 / 0.45);
+    transition:
+        background-color 0.25s,
+        color 0.25s,
+        scale 0.25s var(--ease-cut);
+}
+.photo-arrow:hover {
+    background: var(--color-red);
+    color: #fff;
+    scale: 1.08;
+}
+.photo-arrow:active {
+    scale: 0.95;
+}
+.js [data-reveal] {
+    opacity: 0;
+    transform: translateY(1.75rem);
+}
+.js [data-reveal].is-in {
+    opacity: 1;
+    transform: none;
+    transition:
+        opacity 0.7s var(--ease-cut),
+        transform 0.7s var(--ease-cut);
+}
+@media print {
+    .js [data-reveal] {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* ---- "See all properties" under the listings on phones ---- */
+.see-all {
+    min-height: 3.75rem;
+    color: #fff;
+    font-size: 1.125rem;
+    font-weight: 700;
+    background: linear-gradient(100deg, #6d0408, #da1218 35%, #a90c11 65%, #6d0408) 0 0 / 300% 100%;
+    animation:
+        see-all-flow 6s linear infinite,
+        see-all-glow 2.4s ease-out infinite;
+}
+.see-all svg {
+    animation: see-all-arrow 1.2s ease-in-out infinite alternate;
+}
+@keyframes see-all-flow {
+    to {
+        background-position: -150% 0;
+    }
+}
+@keyframes see-all-glow {
+    from {
+        box-shadow: 0 0 0 0 rgb(218 18 24 / 0.5);
+    }
+    70%,
+    to {
+        box-shadow: 0 0 0 14px rgb(218 18 24 / 0);
+    }
+}
+@keyframes see-all-arrow {
+    to {
+        transform: translateX(6px);
+    }
+}
+
+/* ---- Back to top ---- */
+.to-top {
+    position: fixed;
+    right: max(1rem, env(safe-area-inset-right));
+    bottom: max(1rem, env(safe-area-inset-bottom));
+    z-index: 30;
+    display: grid;
+    width: 3.25rem;
+    height: 3.25rem;
+    place-items: center;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #8e0a10, #e3171d);
+    color: #fff;
+    box-shadow: 0 10px 26px -8px rgb(74 1 4 / 0.7);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(1.5rem) scale(0.7);
+    transition:
+        opacity 0.35s,
+        visibility 0.35s,
+        transform 0.45s var(--ease-cut);
+}
+.to-top.is-in {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+}
+.to-top.is-in svg {
+    animation: to-top-arrow 1s ease-in-out infinite alternate;
+}
+@keyframes to-top-arrow {
+    from {
+        transform: translateY(2px);
+    }
+    to {
+        transform: translateY(-3px);
+    }
+}
+@media print {
+    .to-top {
+        display: none;
+    }
+}
+
+/* ---- Social cards in the footer ---- */
+/* Phones: 3 in a line, the rest centred below. Wider screens: all in one line. */
+.social-cards {
+    --per-line: 3;
+    --gap: 0.625rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--gap);
+}
+.social-cards > li {
+    flex: 0 0 calc((100% - (var(--per-line) - 1) * var(--gap)) / var(--per-line) - 0.02px);
+    min-width: 0;
+}
+@media (min-width: 40rem) {
+    .social-cards {
+        --per-line: 5;
+    }
+}
+@media (min-width: 64rem) {
+    .social-cards {
+        --gap: 1rem;
+    }
+}
+.social-card {
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid rgb(255 255 255 / 0.16);
+    border-radius: 1.75rem;
+    background: rgb(255 255 255 / 0.06);
+    padding: 1.5rem 0.4rem;
+    text-align: center;
+    transition:
+        background-color 0.25s,
+        border-color 0.25s,
+        translate 0.3s var(--ease-cut);
+}
+.social-card:hover {
+    border-color: rgb(255 255 255 / 0.4);
+    background: rgb(255 255 255 / 0.12);
+    translate: 0 -4px;
+}
+.social-icon {
+    display: grid;
+    width: 4rem;
+    height: 4rem;
+    place-items: center;
+    border-radius: 1.35rem;
+    background: rgb(255 255 255 / 0.15);
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+.social-youtube {
+    background: #f00;
+}
+.social-facebook {
+    background: #0866ff;
+}
+.social-instagram {
+    background:
+        radial-gradient(circle at 28% 108%, #fdd45c 0, #fd8d32 24%, #f0394f 46%, transparent 68%),
+        linear-gradient(150deg, #5b51d8, #c32aa3 60%, #e1306c);
+}
+.social-tiktok {
+    background: #000;
+}
+.social-linkedin {
+    background: #0a66c2;
+}
+
+@media (max-width: 39.99rem) {
+    .social-card {
+        border-radius: 1.25rem;
+        padding: 1rem 0.25rem;
+    }
+    .social-card > span:nth-child(2) {
+        margin-top: 0.625rem;
+        font-size: 0.9375rem;
+    }
+    .social-card > span:nth-child(3) {
+        font-size: 0.75rem;
+    }
+    .social-icon {
+        width: 3.25rem;
+        height: 3.25rem;
+        border-radius: 1.1rem;
+    }
+}
+
+/* ---- About text on the homepage: card with a border that fades from red to grey ---- */
+.about-card {
+    border: 2px solid transparent;
+    border-radius: 1.5rem;
+    background:
+        linear-gradient(#fff, #fff) padding-box,
+        linear-gradient(135deg, var(--color-red), var(--color-line) 45%, var(--color-line) 60%, var(--color-red)) border-box;
+    padding: 1.5rem;
+    box-shadow: 0 18px 40px -24px rgb(74 1 4 / 0.35);
+    text-align: justify;
+    hyphens: auto;
+}
+@media (min-width: 40rem) {
+    .about-card {
+        padding: 2rem;
+    }
+}
+
+/* ---- Brokerage on the homepage ---- */
+.brokerage {
+    display: grid;
+    overflow: hidden;
+    border: 1px solid var(--color-line);
+    border-radius: 1.75rem;
+    background: var(--color-ice);
+}
+.brokerage-logo {
+    display: grid;
+    place-items: center;
+    background: #fff;
+    padding: 1.75rem;
+}
+.brokerage-logo img {
+    width: 100%;
+    max-width: 15rem;
+    height: auto;
+}
+@media (min-width: 40rem) {
+    .brokerage-logo {
+        padding: 2.5rem;
+    }
+    .brokerage-logo img {
+        max-width: 18rem;
+    }
+}
+@media (min-width: 64rem) {
+    .brokerage-logo img {
+        max-width: 21rem;
+    }
+    .brokerage {
+        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+        align-items: stretch;
+    }
+}
+
+/* ---- Sliders and map ---- */
+.swiper-slide {
+    height: auto;
+}
+.thumbs .swiper-slide {
+    opacity: 0.55;
+    transition: opacity 0.2s;
+    cursor: pointer;
+}
+.thumbs .swiper-slide:hover,
+.thumbs .swiper-slide-thumb-active {
+    opacity: 1;
+}
+.thumbs .swiper-slide-thumb-active {
+    box-shadow: inset 0 -4px 0 var(--color-red);
+}
+.leaflet-container {
+    font: inherit;
+    z-index: 0;
+}
+.map-price {
+    border: 0;
+    border-radius: 999px;
+    background: #000;
+    padding: 0.2rem 0.7rem;
+    color: #fff;
+    font-weight: 700;
+}
+.map-price::before {
+    border-top-color: #000 !important;
+}
+dialog[open] {
+    animation: rise 0.45s var(--ease-cut) both;
+}
+body:has(dialog[open]) {
+    overflow: hidden;
+}
+.map-pin {
+    fill: var(--color-red);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    @view-transition {
+        navigation: none;
+    }
+    *,
+    ::before,
+    ::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* Filters fold away on phones and tablets */
+@media (max-width: 63.99rem) {
+    details[data-filter-toggle][open] + .filters {
+        display: block;
+    }
+}
+
+/* On computers the filters stay in place while the properties scroll.
+   If they are taller than the screen, they scroll on their own under the cursor. */
+@media (min-width: 64rem) {
+    .filters {
+        position: sticky;
+        top: 6.5rem;
+        max-height: calc(100dvh - 8rem);
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        scrollbar-width: thin;
+        scrollbar-color: var(--color-line) transparent;
+    }
+}

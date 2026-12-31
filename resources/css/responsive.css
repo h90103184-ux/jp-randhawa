@@ -1,0 +1,104 @@
+/* Small-screen rules for every page. Loaded from resources/js/app.js. */
+
+/* Long words and codes wrap instead of pushing the page sideways */
+body {
+    overflow-x: clip;
+}
+h1,
+h2,
+h3,
+dd,
+dt,
+td,
+p,
+a {
+    overflow-wrap: break-word;
+}
+dl > div > * {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+main img,
+footer img {
+    max-width: 100%;
+}
+
+/* About: photo first, text below it. The photo never grows past its real size. */
+@media (max-width: 1023px) {
+    #about > div,
+    #about div:has(> * > img) {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 2rem !important;
+    }
+    #about div > :has(> img) {
+        order: -1;
+        flex: none !important;
+        width: 100%;
+        max-width: 438px;
+        margin-inline: auto;
+    }
+    #about img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+    #about h2 {
+        text-align: center;
+    }
+}
+@media (max-width: 639px) {
+    #about .about-card {
+        padding: 1.25rem;
+        font-size: 1rem;
+    }
+    #about dl {
+        padding: 1.25rem;
+        row-gap: 1.25rem;
+    }
+}
+
+/* No tall empty space under the About section */
+#about {
+    height: auto !important;
+    min-height: 0 !important;
+    padding-bottom: 5rem !important;
+}
+
+/* Footer: JP's logo and the HomeLife card side by side (class added in resources/js/app.js) */
+@media (max-width: 1023px) {
+    .footer-logos {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        gap: 1.25rem !important;
+        grid-column: 1 / -1;
+    }
+    .footer-logos > * {
+        flex: 0 1 auto !important;
+        min-width: 0;
+        max-width: min(calc(50% - 0.625rem), 13rem) !important;
+        margin: 0 !important;
+    }
+    .footer-logos img {
+        height: auto !important;
+        object-fit: contain;
+    }
+}
+
+/* Contact: the red panel repeats the phone and email from the footer, so it only shows beside the form on large screens */
+@media (max-width: 1023px) {
+    #contact > :first-child {
+        display: none !important;
+    }
+}
+
+/* Smaller gap between About and the HomeLife card on small screens */
+@media (max-width: 1023px) {
+    #about {
+        padding-bottom: 2.5rem !important;
+    }
+}
