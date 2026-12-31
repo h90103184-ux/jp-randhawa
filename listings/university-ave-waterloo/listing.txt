@@ -1,0 +1,90 @@
+# Lines that start with # are notes and are ignored.
+# Keep the names on the left as they are and write after the colon.
+# Leave a line empty if it does not apply.
+
+Title: 425 University Ave E, Waterloo
+Listing number: X14264612
+
+# Type must be one of: office, shop, apartment, apartment-building, condominium, single-family, villa
+Type: shop
+# Label is shown instead of the type, for example Sale Of Business
+Label: Sale Of Business
+# For must be sale or rent
+For: sale
+# Price in dollars. For rent, the price per month
+Price: 179,000
+
+Address: 425 University Ave E
+City: Waterloo
+Postal code: N2K 4C9
+# Location line is the grey line under the title. If empty, the address is used
+Location line: Waterloo, Waterloo, Ontario N2K 4C9
+
+Bedrooms:
+Bathrooms:
+Garages:
+# Area in square feet
+Area: 975
+Year built:
+
+# Year-month-day
+Listed on: 2026-12-16
+# When it sells: write the sold date here, change Price to the sold price,
+# and put the old asking price in List price. Leave both empty until then
+Sold on:
+List price:
+# yes or no. "no" hides the listing without deleting it
+Show on site: yes
+Featured: no
+
+# Map: no, or the two numbers you get by right-clicking the place in Google Maps
+Map: no
+
+Small print: PropTx Innovations Inc. (PropTx) and Toronto Regional Real Estate Board (TRREB) assumes no responsibility for the accuracy of any information shown. Copyright TRREB 2026, used under license to PropTx 2026.
+
+[Client Remarks]
+Discover an established and successful running New Orleans Pizza business Nestled in the heartof waterloo, ON. with prime location on 425 University Avenue with great visibility, withinvery busy plaza and also has school order in place and has more potential for future. RentApproximately $4712.88 including TMI and Water bill. Lease 4+5 option. Royalty and advertisingfees 6% & 2%. Financials available through Listing Agents. Don't miss the opportunity be yourown Boss.
+
+[Overview]
+Type: Sale Of Business
+Total area: 975 Sq Ft
+Use: Pizzeria
+Category: Without Property
+Taxes: $0 (2025) Annual
+
+[Listing Information]
+PIN#: 222990278
+Taxes: $0 (2025) Annual
+Tax Year: 2025
+Legal Description: PLAN 1783 PT BLK 13 RP58R9222 PART 1
+Status: Available
+Possession Remarks: TBD
+Seller Property Info Statement: No
+
+[Property Information]
+Lot Size: 0 x 0 Feet
+Lot Code: Unit
+Dir/Cross St: University Ave/Bridge St W
+Directions: University Ave/Bridge St W
+Garage Type: None
+A/C: Yes
+Zoning: Commercial C4
+HST Applicable To Sale Price: Included In
+Freestanding: No
+Franchise: Yes
+Retail Area: 975 Sq Ft
+Chattels: Yes
+Days Open: 7
+Hours Open: Monday to Wednesday: 11a.m to 9 p.m ; Thursday to Saturday:11a.m to 10 p.m Sunday 12 p.m to 8 p.m
+Employees: 3
+Seats: 3
+Area: Waterloo
+Municipality: Waterloo
+Washrooms: 0
+Basement: N
+Elevator: None
+Heating Type: Gas Forced Air Closd
+Water: Municipal
+Utilities: Available
+Area Influences: –
+Property Type: Sale Of Business
