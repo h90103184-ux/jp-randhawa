@@ -1,0 +1,96 @@
+# Lines that start with # are notes and are ignored.
+# Keep the names on the left as they are and write after the colon.
+# Leave a line empty if it does not apply.
+
+Title: 39 Rivalda Rd, Toronto
+Listing number: W13536580
+
+# Type must be one of: office, shop, apartment, apartment-building, condominium, single-family, villa
+Type: office
+# Label is shown instead of the type, for example Sale Of Business
+Label: Office
+# For must be sale or rent
+For: rent
+# Price in dollars. For rent, the price per month
+Price: contact
+
+Address: 39 Rivalda Rd
+City: Toronto
+Postal code: M9M 2M4
+# Location line is the grey line under the title. If empty, the address is used
+Location line: Toronto W05, Humbermede, Toronto, Ontario M9M 2M4
+
+Bedrooms:
+Bathrooms:
+Garages:
+# Area in square feet
+Area: 100
+Year built:
+
+# Year-month-day
+Listed on: 2026-07-08
+# When it sells: write the sold date here, change Price to the sold price,
+# and put the old asking price in List price. Leave both empty until then
+Sold on:
+List price:
+# yes or no. "no" hides the listing without deleting it
+Show on site: yes
+Featured: no
+
+# Map: no, or the two numbers you get by right-clicking the place in Google Maps
+Map: no
+
+Small print: PropTx Innovations Inc. (PropTx) and Toronto Regional Real Estate Board (TRREB) assumes no responsibility for the accuracy of any information shown. Copyright TRREB 2026, used under license to PropTx 2026.
+
+[Client Remarks]
+This Is An Outstanding User/Investor Opportunity On A 1.66 Acre Lot With 2 Freestanding Industrial Buildings A. Total Floor Area With Approx. 7,000 SF Of Office On 2 Floors, 2TL/4DI, Led Lighting. Well Maintained Buildings With Construction Completed In 2001. Zoning Allows Many Uses Including Open Storage. Flexible Property Configurations. Quick Access To Highway 400 & 401, Along With Transit Nearby. Offers To Be Reviewed As Presented Office space available for sub-lease above established ethnic grocery store. Convenient location with strong foot traffic and easy access. Functional office ideal for professional or service uses. Ample parking onsite. Close to major transit routes and community amenities.
+
+[Overview]
+Type: Office
+Total area: 100 Sq Ft
+Use: Other
+Category: Office
+For: Sub-lease
+
+[Listing Information]
+PIN#: 102940241
+Taxes: $0 (2025) Annual
+Tax Year: 2025
+Legal Description: PT W1/2 LT 16 CON 5 WYS TWP OF YORK PT 1 & 14 64R9712; TORONTO (N YORK) , CITY OF TORONTO
+Status: Available
+Minimum Rental Term: 12
+Maximum Rental Term: 47
+Possession Remarks: TBD
+Seller Property Info Statement: No
+
+[Property Information]
+Lot Size: 155.91 x 470.33 Feet
+Lot Code: Lot
+Dir/Cross St: Sheppard Ave W & Highway 400
+Directions: Sheppard Ave W & Highway 400
+Garage Type: None
+A/C: Yes
+Zoning: Employment Industrial (E)
+Freestanding: Yes
+Office Apt Area: 35 %
+Industrial Area: 65 %
+Retail Area: 35 %
+Rail: Yes
+Area: Toronto
+Municipality: Toronto W05
+Community: Humbermede
+Washrooms: 0
+Basement: N
+Elevator: None
+Heating Type: Gas Forced Air Closd
+Water: Municipal
+Sewers: San+Storm
+Utilities: Available
+Area Influences: –
+Property Type: Office
+
+[Features]
+- Sprinklers
+
+[Security Features]
+- Yes
