@@ -1,0 +1,89 @@
+# Lines that start with # are notes and are ignored.
+# Keep the names on the left as they are and write after the colon.
+# Leave a line empty if it does not apply.
+
+Title: 6 Main St, Perth East
+Listing number: X14234154
+
+# Type must be one of: office, shop, apartment, apartment-building, condominium, single-family, villa
+Type: shop
+# Label is shown instead of the type, for example Sale Of Business
+Label: Sale Of Business
+# For must be sale or rent
+For: sale
+# Price in dollars. For rent, the price per month
+Price: 195,000
+
+Address: 6 Main St
+City: Perth East
+Postal code: N0R 1M0
+# Location line is the grey line under the title. If empty, the address is used
+Location line: Perth East, Milverton, Perth, Ontario N0R 1M0
+
+Bedrooms:
+Bathrooms:
+Garages:
+# Area in square feet
+Area:
+Year built:
+
+# Year-month-day
+Listed on: 2026-12-04
+# When it sells: write the sold date here, change Price to the sold price,
+# and put the old asking price in List price. Leave both empty until then
+Sold on:
+List price:
+# yes or no. "no" hides the listing without deleting it
+Show on site: yes
+Featured: no
+
+# Map: no, or the two numbers you get by right-clicking the place in Google Maps
+Map: no
+
+Small print: PropTx Innovations Inc. (PropTx) and Toronto Regional Real Estate Board (TRREB) assumes no responsibility for the accuracy of any information shown. Copyright TRREB 2026, used under license to PropTx 2026.
+
+[Client Remarks]
+Finally! This Is The Opportunity For You To Be Your Own Boss And Become Part Of A Well-Established New Orleans Pizza Franchise. Join the pizza franchise revolution & seize the opportunity to grow your business. This store Will Not Disappoint. Franchise transfer fee will be split between seller and buyer on 50/50 basics. Rent : 1500 including HST and TMI, Food cost:31-35, Labor- 22%, Royalties: 6 %, and 2 % advertising, Utilities: $ 1100 per month. Please do not go directly or talk to Staff.. Financials available through Listing Agents. Don't miss the opportunity. With a solid customer base and significant growth potential, this is a prime opportunity to elevate an already successful franchise.
+
+[Overview]
+Type: Sale Of Business
+Use: Pizzeria
+Category: Without Property
+Taxes: $0 (2026) Annual
+
+[Listing Information]
+PIN#: 530670163
+Taxes: $0 (2026) Annual
+Tax Year: 2026
+Status: Available
+Possession Remarks: Flexible
+Assessment: / 2025
+Seller Property Info Statement: No
+
+[Property Information]
+Lot Size: 37 x 105 Feet
+Lot Size Source: MPAC
+Lot Code: Unit
+Dir/Cross St: Main St and Mill St W
+Directions: Main St and Mill St W
+Garage Type: None
+A/C: Yes
+Zoning: C1
+HST Applicable To Sale Price: Included In
+Freestanding: No
+Franchise: Yes
+Retail Area: 100 %
+Chattels: Yes
+Days Open: 7
+Hours Open: Monday to Thursday 11am to 8pm, Friday & Saturday 11am to 9pm, Sunday 12pm to 7pm
+Employees: 4
+Seats: 0
+Area: Perth
+Municipality: Perth East
+Community: Milverton
+Washrooms: 0
+Basement: N
+Heating Type: Gas Forced Air Closd
+Water: Municipal
+Area Influences: –
+Property Type: Sale Of Business

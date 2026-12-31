@@ -1,0 +1,98 @@
+# Lines that start with # are notes and are ignored.
+# Keep the names on the left as they are and write after the colon.
+# Leave a line empty if it does not apply.
+
+Title: 13229 Ilderton Rd, Middlesex Centre
+Listing number: X13827384
+
+# Type must be one of: office, shop, apartment, apartment-building, condominium, single-family, villa
+Type: shop
+# Label is shown instead of the type, for example Sale Of Business
+Label: Sale Of Business
+# For must be sale or rent
+For: sale
+# Price in dollars. For rent, the price per month
+Price: 239,000
+
+Address: 13229 Ilderton Rd
+City: Middlesex Centre
+Postal code: N0M 2A0
+# Location line is the grey line under the title. If empty, the address is used
+Location line: Middlesex Centre, Ilderton, Middlesex, Ontario N0M 2A0
+
+Bedrooms:
+Bathrooms:
+Garages:
+# Area in square feet
+Area:
+Year built:
+
+# Year-month-day
+Listed on: 2026-09-25
+# When it sells: write the sold date here, change Price to the sold price,
+# and put the old asking price in List price. Leave both empty until then
+Sold on:
+List price:
+# yes or no. "no" hides the listing without deleting it
+Show on site: yes
+Featured: no
+
+# Map: no, or the two numbers you get by right-clicking the place in Google Maps
+Map: no
+
+Small print: PropTx Innovations Inc. (PropTx) and Toronto Regional Real Estate Board (TRREB) assumes no responsibility for the accuracy of any information shown. Copyright TRREB 2026, used under license to PropTx 2026.
+
+[Client Remarks]
+This is a Fabulous Opportunity To Own A Well-Established Successful Franchise...Which Is Easy To Run, Rewarding Business With Great Profit Margins In An Ideal Location. Advertising And Promotion Provided, Centralized Call Center, Ongoing Business Development, Online Ordering Platform Along With Research And Development All Provided. The business is already generating very good sales with significant upside potential as ongoing residential development continues to transform the area. Monthly sales consistently range from $26,000 to $30,000, delivering dependable cash flow. The location benefits from exceptionally low overhead, with rent of Approximately $2034 per month including TMI. Food costs average between 36%-38%, while franchise fees are set at 5% royalty and 3% advertising.
+
+[Overview]
+Type: Sale Of Business
+Use: Pizzeria
+Category: Without Property
+Taxes: $0 (2025) Annual
+
+[Listing Information]
+PIN#: 081350433
+Taxes: $0 (2025) Annual
+Tax Year: 2025
+Legal Description: PT LT 26 CON 10 DESIGNATED AS PTS 1 & 6 PL 33R-13845 MUNICIPALITY OF MIDDLESEX CENTRE
+Status: Available
+Possession Remarks: Flexible
+Seller Property Info Statement: Yes
+
+[Property Information]
+Lot Size: 0 x 0 Feet
+Lot Size Source: MPAC
+Lot Code: Unit
+Dir/Cross St: Ilderton Road
+Directions: Ilderton Road
+Garage Type: None
+A/C: Yes
+Zoning: C1
+HST Applicable To Sale Price: Included In
+Freestanding: No
+Franchise: Yes
+Retail Area: 100 %
+Rail: No
+Chattels: Yes
+Days Open: 7
+Hours Open: MONDAY TO THURSDAY : 11 A.M TO 8 P.M FRIDAY AND SATURDAY: 11 A.M TO 9 P.M AND SUNDAY 4 P.M TO 8 P.M
+Employees: 3
+Seats: 4
+Area: Middlesex
+Municipality: Middlesex Centre
+Community: Ilderton
+Washrooms: 0
+Basement: N
+Heating Type: Gas Forced Air Closd
+Water: Municipal
+Sewers: San+Storm
+Utilities: Available
+Area Influences: –
+Property Type: Sale Of Business
+
+[Features]
+- Sprinklers
+
+[Security Features]
+- Yes
