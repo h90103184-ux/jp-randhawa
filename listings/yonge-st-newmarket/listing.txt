@@ -1,0 +1,98 @@
+# Lines that start with # are notes and are ignored.
+# Keep the names on the left as they are and write after the colon.
+# Leave a line empty if it does not apply.
+
+Title: 17600 Yonge St, Newmarket
+Listing number: N13853336
+
+# Type must be one of: office, shop, apartment, apartment-building, condominium, single-family, villa
+Type: shop
+# Label is shown instead of the type, for example Sale Of Business
+Label: Sale Of Business
+# For must be sale or rent
+For: sale
+# Price in dollars. For rent, the price per month
+Price: 229,000
+
+Address: 17600 Yonge St
+City: Newmarket
+Postal code: L3Y 4Z1
+# Location line is the grey line under the title. If empty, the address is used
+Location line: Newmarket, Woodland Hill, York, Ontario L3Y 4Z1
+
+Bedrooms:
+Bathrooms:
+Garages:
+# Area in square feet
+Area: 405
+Year built:
+
+# Year-month-day
+Listed on: 2026-10-02
+# When it sells: write the sold date here, change Price to the sold price,
+# and put the old asking price in List price. Leave both empty until then
+Sold on:
+List price:
+# yes or no. "no" hides the listing without deleting it
+Show on site: yes
+Featured: no
+
+# Map: no, or the two numbers you get by right-clicking the place in Google Maps
+Map: no
+
+Small print: PropTx Innovations Inc. (PropTx) and Toronto Regional Real Estate Board (TRREB) assumes no responsibility for the accuracy of any information shown. Copyright TRREB 2026, used under license to PropTx 2026.
+Notice: Sold conditional (SC)
+
+[Client Remarks]
+Here is your chance to own a popular franchise in one of Newmarket's best and busiest shopping malls. Turn key business in food court of very popular Upper Canada Mall Prime location. Training available. Fully equipped with modern finishes, updated equipment, and a streamlined layout, the business offers a seamless takeover for an owner-operator or investor. Financials available for qualified buyers. Don't miss outstart your journey with one of the top-performing franchises today. Sales of 2026 from 1st January till 28th September : Approx. $615,000 TO $625,000: Approx. Lease: Current Lease Long Term Till 2027 +5 Years. Store Area: Approx. 405 Sq. Ft. Full Training Will Be Provided To The New Buyer. Don't Miss This Opportunity! Price include all transfer fee and training fee.
+
+[Overview]
+Type: Sale Of Business
+Total area: 405 Sq Ft
+Use: Food Court Outlet
+Category: Without Property
+Taxes: $0 (2026) Annual
+
+[Listing Information]
+PIN#: 035545210
+Taxes: $0 (2026) Annual
+Tax Year: 2026
+Status: Available
+Possession Remarks: Flexible
+Assessment: / 2025
+Seller Property Info Statement: No
+
+[Property Information]
+Lot Size: 0 x 0 Feet
+Lot Code: Unit
+Dir/Cross St: Yonge Street
+Directions: Yonge Street
+Garage Type: Outside/Surface
+A/C: Yes
+Zoning: UC-R Commercial
+HST Applicable To Sale Price: Included In
+Freestanding: No
+Franchise: Yes
+Retail Area: 100 %
+Chattels: Yes
+Days Open: 7
+Hours Open: Monday to Saturday = 10AM to 8:30PM & Sunday= 10AM to 6:30PM
+Employees: 4
+Seats: 0
+Area: York
+Municipality: Newmarket
+Community: Woodland Hill
+Washrooms: 0
+Basement: N
+Heating Type: Gas Forced Air Open
+Water: Municipal
+Sewers: San+Storm
+Utilities: Available
+Area Influences: –
+Property Type: Sale Of Business
+
+[Features]
+- Sprinklers
+
+[Security Features]
+- Yes

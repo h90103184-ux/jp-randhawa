@@ -1,0 +1,94 @@
+# Lines that start with # are notes and are ignored.
+# Keep the names on the left as they are and write after the colon.
+# Leave a line empty if it does not apply.
+
+Title: 220 Yonge St H023, Toronto
+Listing number: C14230888
+
+# Type must be one of: office, shop, apartment, apartment-building, condominium, single-family, villa
+Type: shop
+# Label is shown instead of the type, for example Sale Of Business
+Label: Sale Of Business
+# For must be sale or rent
+For: sale
+# Price in dollars. For rent, the price per month
+Price: 289,000
+
+Address: 220 Yonge St H023
+City: Toronto
+Postal code: M5B 2H1
+# Location line is the grey line under the title. If empty, the address is used
+Location line: Toronto C01, Bay Street Corridor, Toronto, Ontario M5B 2H1
+
+Bedrooms:
+Bathrooms:
+Garages:
+# Area in square feet
+Area: 346
+Year built:
+
+# Year-month-day
+Listed on: 2026-12-03
+# yes or no. "no" hides the listing without deleting it
+Show on site: yes
+Featured: yes
+
+# Map: no, or the two numbers you get by right-clicking the place in Google Maps
+Map: no
+
+Small print: PropTx Innovations Inc. (PropTx) and Toronto Regional Real Estate Board (TRREB) assumes no responsibility for the accuracy of any information shown. Copyright TRREB 2026, used under license to PropTx 2026.
+
+[Client Remarks]
+Successful Turn-Key Franchise Business For Sale (Franchise opportunity). Step into ownership of Marry Me Mochi, a trendy and fast-growing dessert concept specializing in Japanese-style mochi donuts, one of the most in-demand treats in today's dessert market. Located in the highly sought after, CF Toronto Eaton Centre. this business benefits from strong daily foot traffic, an upscale customer base, and excellent brand visibility. Marry Me Mochi quickly built a loyal following thanks to its unique product offering: fresh, handcrafted mochi donuts known for their soft, chewy texture and eye-catching designs. With a menu featuring popular flavors like matcha, black sesame, chocolate, and rotating seasonal creations, the brand appeals to a wide demographic-from teens and families to food enthusiasts and social media influencers. Annual Sales Over $40000 From January 1st till 31st August 2026; Franchise 6% Turn-Key Business, Strong Stable Income, Training Will Be Provided. One Of Lifetime Chance To Own Business In Eaton Center .
+
+[Overview]
+Type: Sale Of Business
+Total area: 346 Sq Ft
+Use: Bakery
+Category: Without Property
+Taxes: $0 (2026) T.M.I.
+
+[Listing Information]
+Taxes: $0 (2026) T.M.I.
+Tax Year: 2026
+Legal Description: PCL 7-13 SEC A2A; PT LT 134 PL 45 TORONTO PT 8, 66R17869; S/T THE LAND TITLES ACT AND ANY OTHER ACT: THE LIABILITIES, RIGHTS AND INTERESTS MENTIONED IN SUBSECTION 1 SEC 51 OF THE LAND TITLES ACT, SAVE AND EXCEPT THE PARTICULARS MENTIONED IN PARAGRAPHS 1 TO 5 AND 8 THEREOF, BUT SUBJECT NEVERTHELESS TO PROVINCIAL TAXES AND SUCCESSION DUTIES AND MUNICIPAL TAXES, CHARGES, RATES OR ASSESSMENTS AND SCHOOL OR WATER RATES IMPOSED SUBSEQUENT TO 9/7/73; TORONTO , CITY OF TORONTO
+Status: Available
+Possession Remarks: TBD
+Seller Property Info Statement: No
+
+[Property Information]
+Lot Size: 0 x 0 Feet
+Lot Code: Unit
+Dir/Cross St: Yonge St/Queen St
+Directions: Level 1 of Eaton Centre
+Garage Type: Underground
+A/C: Yes
+Zoning: Commercial
+HST Applicable To Sale Price: Included In
+Freestanding: No
+Franchise: Yes
+Retail Area: 100 %
+Rail: No
+Chattels: Yes
+Days Open: 7
+Hours Open: Mon-Sat 10am-9pm. Sun 11am-7pm
+Employees: 3
+Seats: 0
+Area: Toronto
+Municipality: Toronto C01
+Community: Bay Street Corridor
+Washrooms: 0
+Apt/Unit: H023
+Basement: N
+Heating Type: Gas Forced Air Open
+Water: Municipal
+Sewers: San+Storm
+Utilities: Available
+Area Influences: –
+Property Type: Sale Of Business
+
+[Features]
+- Sprinklers
+
+[Security Features]
+- Yes
